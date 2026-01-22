@@ -1,0 +1,18 @@
+{
+  "type": "module",
+  "scripts": {
+    "build": "nitro build",
+    "dev": "nitro dev",
+    "preview": "npx srvx --prod .output/",
+    "start": "node .output/server/index.mjs",
+    "bun:start": "bun run src/server.ts"
+  },
+  "devDependencies": {
+    "nitro": "latest",
+    "rolldown": "latest"
+  },
+  "dependencies": {
+    "@acme/foo": "workspace:*",
+    "hono": "^4.11.5"
+  }
+}
